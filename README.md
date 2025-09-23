@@ -1,5 +1,4 @@
 # Sentiment-Bond-Analysis
-Correlation analysis of FinBERT/BondBERT applied sentiment on bond market data
 
 • Developed a transformer model ('BondBERT') to perform sentiment analysis on the UK bond market news articles by
 fine-tuning a foundational financial language model.
@@ -44,7 +43,7 @@ With a rolling average of sentiment and log returned bond prices (7 days and 30 
 
 # Predictive performance
 
-The predictive performance of BondBERT was compared with FinBERT's using an LSTM, and providing the sentiment values from each as a feature before prediction:
+The predictive performance of BondBERT was compared with FinBERT's using an LSTM, by providing the sentiment values from each as a feature before prediction:
 
 <img width="1086" height="397" alt="image" src="https://github.com/user-attachments/assets/8623a99e-28da-4e22-973f-bfaf6a4093ed" />
 
