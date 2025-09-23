@@ -3,11 +3,15 @@ Correlation analysis of FinBERT/BondBERT applied sentiment on bond market data
 
 • Developed a transformer model ('BondBERT') to perform sentiment analysis on the UK bond market news articles by
 fine-tuning a foundational financial language model.
+
 • Processed and analysed two large datasets: UK bond market price data (2018-2025) and a corresponding corpus of
 financial news.
+
 • Engineered a custom training dataset by using GPT-4 to apply sentiment labels to ~20,000 bond-related news articles.
+
 • Conducted statistical analysis using Pearson correlation tests to measure the relationship between daily news sentiment
 and bond price changes.
+
 • Benchmarked the custom 'BondBERT' model against the established FinBERT model to evaluate performance.
 
 
